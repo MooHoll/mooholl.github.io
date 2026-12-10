@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-![wasp](../files/Roach.png){:width="250px" .align-right} 
+![Roach](../files/Roach.png){:width="250px" .align-right} 
 
 <h3>Wild population epigenetics</h3>
 The field of epigenetics has previously been constrained to within-lab model organsims. We now have the technology and baseline knowledge to examine epigenetic mechanisms in wild populations. This is an extremely difficult undertaking as almost anything you can think of can influence the epigenome (see [here](https://www.dropbox.com/scl/fi/lhvufr9n4y1p4u8umqlfd/Nuances_DNA_methylation_data.pptx?rlkey=zp4j4g96n22w9xbnza6vvfja3&st=ahhrx9r2&dl=0)). We currently have a collaborative project with the [Angling Trust](https://anglingtrust.net/) to examine population epigenetic signaures of wild Roach via non-invasive sampling techniques. 
