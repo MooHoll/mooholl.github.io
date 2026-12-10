@@ -62,9 +62,9 @@ In addition to the core lab, we are part of an active Division/School with multi
 <details>
   <summary> <b><font size="+1">Undergraduate Students:</font></b> </summary>
 
-<b>Umama Naleef</b> (BSc 2026, Medical Genetics): Phenotypic and DNA methylation effects of PFOA in <i>Nasonia vitripennis</i>.
+<p><b>Umama Naleef</b> (BSc 2026, Medical Genetics): Phenotypic and DNA methylation effects of PFOA in <i>Nasonia vitripennis</i>.</p>
 
-<b>Bilal Dasoqi</b> (BSc 2026, Medical Biochemistry): Phenotypic and DNA methylation effects of Glyphosate in <i>Nasonia vitripennis</i>.
+<p><b>Bilal Dasoqi</b> (BSc 2026, Medical Biochemistry): Phenotypic and DNA methylation effects of Glyphosate in <i>Nasonia vitripennis</i>.</p>
 
 <p><b>Nidhi Nayyar</b> (BSc 2025): Epigenetic and phenotypic consequences of Glyphosate exposure - testing a novel exposure method in <i>Nasonia vitripennis</i>.</p>
 
