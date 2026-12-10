@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-<img src="../files/daphnia.png" alt="Roach" style="float:right;width:250px" />
+<img src="../files/Roach.png" alt="Roach" style="float:right;width:250px" />
 
 <h3>Wild population epigenetics</h3>
 The field of epigenetics has previously been constrained to within-lab model organsims. We now have the technology and baseline knowledge to examine epigenetic mechanisms in wild populations. This is a difficult undertaking as almost anything you can think of can influence the epigenome (see [here](https://www.dropbox.com/scl/fi/lhvufr9n4y1p4u8umqlfd/Nuances_DNA_methylation_data.pptx?rlkey=zp4j4g96n22w9xbnza6vvfja3&st=ahhrx9r2&dl=0)). We currently have a collaborative project with the [Angling Trust](https://anglingtrust.net/) to examine population epigenetic signaures of wild Roach via non-invasive sampling techniques. 
@@ -22,7 +22,7 @@ Environmental pollution is a major cause of both human disease and species popul
 <img src="../files/daphnia.png" alt="daphnia" style="float:right;width:250px" />
 
 <h3>The role of epigenetic mechanisms in evolutionary</h3>
-Climate change and human impact are currently the major drivers of species loss. Some models have predicted that we are in the midst of a sixth mass extinction event. We need to understand how species can adapt to rapid environmental change in order to mitigate these losses. Epigenetic mechanisms have been predicted to play a role in rapid species adatation. We use the newly emerging field of population epigenetics to examine the relationship between the genome and epigenome, in the context of species adaptation. Currently the lab has ongoing projects on temporal population epigenetics in waterfleas (<i>Daphnia magna</i>) and the genome/epigenome interaction in jewel wasps (<i>Naosnia vitripennis</i>).
+Climate change and human impact are currently the major drivers of species loss. Some models have predicted that we are in the midst of a sixth mass extinction event. We need to understand how species can adapt to rapid environmental change in order to mitigate these losses. Epigenetic mechanisms have been predicted to play a role in rapid species adatation. We use the newly emerging field of population epigenetics to examine the relationship between the genome and epigenome, in the context of species adaptation. Currently the lab has ongoing projects on temporal population epigenetics in waterfleas (<i>Daphnia magna</i>, with the [University of Birmingham, Prof Luisa Orsini](https://www.birmingham.ac.uk/staff/profiles/biosciences/orsini-luisa)) and the genome/epigenome interaction in jewel wasps (<i>Naosnia vitripennis</i>, with [Prof Eamonn Mallon](https://le.ac.uk/people/eamonn-mallon)).
 
 ---
 
