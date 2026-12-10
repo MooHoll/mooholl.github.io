@@ -22,7 +22,7 @@ Check out this [database](https://ecrcentral.org/fundings) of worldwide fellowsh
 Doctoral training partnership adverts will appear around October for entry in the upcoming year, these are scholarships that you apply for in order to carry out PhD research.
 
 [CENTA](https://centa.ac.uk/) - environmental-application focused \\
-Deadline around November.
+Deadline around December/January for the main call or around October for the Opportunity fund for ethnic minority students.
 
 [MIBTP](https://warwick.ac.uk/fac/cross_fac/mibtp/) - molecular biology focused \\
 Deadline around November.

@@ -12,18 +12,18 @@ Here are some of my favourite societies. Societies are useful to join as they us
 - [Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology](https://www.sortee.org/)
 - [The European Society for Evolutionary Biology](https://eseb.org)
 - [The Genetics Society](https://genetics.org.uk)
+- [Fisheries Society of the British Isles](https://fsbi.org.uk/)
 - [British Ecological Society](https://www.britishecologicalsociety.org)
 - [Society for Molecular Biology and Evolution](https://www.smbe.org/smbe/default.aspx)
 - [The Royal Entomological Society](https://www.royensoc.co.uk)
 - [Society for Environmental Toxicology and Chemistry](https://www.setac.org/)
 - [The British Toxicology Society](https://www.thebts.org/)
 - [UK Environmental Mutagenesis Society](https://ukems.org.uk/)
-- [Fisheries Society of the British Isles](https://fsbi.org.uk/)
 
 
 <h2>Fellowships</h2>
 
-Fellowships are post-PhD opportunites to obtain your own funding to carry out an independent piece of research. They are super competative but look fantastic for your career and make obtaining a 'permanent' academic position much easier. There are various types, e.g.
+Fellowships are post-PhD opportunites to obtain your own funding to carry out an independent piece of research. They are super competative but look fantastic for your career and make obtaining a 'permanent' academic position much easier. There are various types, e.g.,
 
 - **Short-term fellowships** such as the [EMBO short-term fellowship](https://www.embo.org/funding-awards/fellowships/short-term-fellowships.html) which offers a 3month stay in another research lab. It's possible to do one of these during your PhD. There are also smaller ones such as the [Varley Gradwell Travelling Fellowship](https://www.zoo.ox.ac.uk/trustfunds#collapse405916) which supports a short project on entomology.
 
@@ -32,4 +32,4 @@ Fellowships are post-PhD opportunites to obtain your own funding to carry out an
 
 This website lists 100s of fellowship opportunities world wide: [Early Career Researchers Central](https://ecrcentral.org/fundings).
 
-Some excellent advise for writing a [UK BBSRC fellowship](https://elisagranato.com/how-to-apply-for-a-uk-postdoc-fellowship#interview) (also good advise generally for fellowships.)
+Some excellent advise for writing a [UK BBSRC fellowship](https://elisagranato.com/how-to-apply-for-a-uk-postdoc-fellowship#interview) (also good advise generally for fellowships).
