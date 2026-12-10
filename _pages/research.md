@@ -21,8 +21,8 @@ Environmental pollution is a major cause of both human disease and species popul
 
 <img src="../files/daphnia.png" alt="daphnia" style="float:right;width:250px" />
 
-<h3>The role of epigenetic mechanisms in evolutionary</h3>
-Climate change and human impact are currently the major drivers of species loss. Some models have predicted that we are in the midst of a sixth mass extinction event. We need to understand how species can adapt to rapid environmental change in order to mitigate these losses. Epigenetic mechanisms have been predicted to play a role in rapid species adatation. We use the newly emerging field of population epigenetics to examine the relationship between the genome and epigenome, in the context of species adaptation. Currently the lab has ongoing projects on temporal population epigenetics in waterfleas (<i>Daphnia magna</i>, with the [University of Birmingham, Prof Luisa Orsini](https://www.birmingham.ac.uk/staff/profiles/biosciences/orsini-luisa)) and the genome/epigenome interaction in jewel wasps (<i>Naosnia vitripennis</i>, with [Prof Eamonn Mallon](https://le.ac.uk/people/eamonn-mallon)).
+<h3>The role of epigenetic mechanisms in evolutionary processes</h3>
+Climate change and human impact are currently the major drivers of species loss. Some models have predicted that we are in the midst of a sixth mass extinction event. We need to understand how species can adapt to rapid environmental change in order to mitigate these losses. Epigenetic mechanisms have been predicted to play a role in rapid species adatation. We use the newly emerging field of population epigenetics to examine the relationship between the genome and epigenome, in the context of species adaptation. Currently the lab has ongoing projects on temporal population epigenetics in waterfleas (<i>Daphnia magna</i>, with the [University of Birmingham, Prof Luisa Orsini](https://www.birmingham.ac.uk/staff/profiles/biosciences/orsini-luisa)) and the genome/epigenome interaction in jewel wasps (<i>Naosnia vitripennis</i>, with [Prof Eamonn Mallon](https://le.ac.uk/people/eamonn-mallon)) and butterflies (<i>Vanessa cardui</i>) with [Dr Julien Devilliers](https://juliendevi.github.io/).
 
 ---
 
@@ -35,8 +35,8 @@ In addition to being a major environmental pollutant, pesticides are losing effi
 
 <h2>Previous projects / side-hustles:</h2>
 
-- <b>Ongoing:</b> epi-eDNA for endangered and invasive crayfish monitoring (currently on hold, previously with [Project Baseline](https://projectbaselineuk.org/))
-- <b>Ongoing:</b> Population genetics of Salmon in the River Trent (in collaboration with the [Trent Rivers Trust](https://www.trentriverstrust.org/))
+- <b>Ongoing:</b> epi-eDNA for endangered and invasive crayfish monitoring (currently on hold, with [Project Baseline](https://projectbaselineuk.org/))
+- <b>Ongoing:</b> Population genetics of Salmon in the River Trent (with the [Trent Rivers Trust](https://www.trentriverstrust.org/))
 - <b>Ongoing:</b> The influence of genetic variation on epigenetic clocks.
 
 - The role of DNA methylation in paternal genome elimination in mealybugs.
