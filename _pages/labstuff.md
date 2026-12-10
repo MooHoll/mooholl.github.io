@@ -75,6 +75,6 @@ General project management:
 <h3>Group retreat pictures</h3>
 
 <img src="../files/Retreat_2022.png" alt="2022" style="float:left;width:250px">
-<img src="../files/Retreat_2023.png" alt="2023" style="float:left;width:450px">
+<img src="../files/Retreat_2023.png" alt="2023" style="float:left;width:350px">
 <img src="../files/Retreat_2024.png" alt="2024" style="float:left;width:250px">
 <img src="../files/Retreat_2026.png" alt="2026" style="float:left;width:450px">
