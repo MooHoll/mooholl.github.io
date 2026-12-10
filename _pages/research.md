@@ -35,11 +35,11 @@ In addition to being a major environmental pollutant, pesticides are losing effi
 
 ---
 
-<h2>Previous Projects / side-hustles:</h2>
+<h2>Previous projects / side-hustles:</h2>
 
-- Ongoing: epi-eDNA for endangered and invasive crayfish monitoring (currently on hold, previously with [Project Baseline](https://projectbaselineuk.org/))
-- Ongoing: Population genetics of Salmon in the River Trent (in collaboration with the [Trent Rivers Trust](https://www.trentriverstrust.org/))
-- Ongoing: The influence of genetic variation on epigenetic clocks.
+- <b>Ongoing:</b> epi-eDNA for endangered and invasive crayfish monitoring (currently on hold, previously with [Project Baseline](https://projectbaselineuk.org/))
+- <b>Ongoing:</b> Population genetics of Salmon in the River Trent (in collaboration with the [Trent Rivers Trust](https://www.trentriverstrust.org/))
+- <b>Ongoing:</b> The influence of genetic variation on epigenetic clocks.
 
 - The role of DNA methylation in paternal genome elimination in mealybugs.
 - Characterisation of sex-specific DNA methylation profiles in crop pest species.
