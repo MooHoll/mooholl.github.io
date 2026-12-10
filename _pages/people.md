@@ -10,18 +10,15 @@ author_profile: true
 In addition to the core lab, we are part of an active Division/School with multiple seminar series and a thriving PhD culture. At University level, we associate with the Institute for Environmental Futures and the Centre for Environmental Health and Sustainability. These groups provide a rich interdisciplinary and social environment.
 
 <h2>Current Members:</h2>
-<!--<b>Lucy Hough</b> (MBiolSci 2027, Medical Genetics): Does DNA methylation knockdown influence phenotypic responses to pollution exposure?
-<b>Pamela Santos</b> (MBiolSci 2027, Medical Genetics): Establishment of a novel epigenetic model towards 3Rs policy.-->
+<b>Lucy Hough</b> (MBiolSci 2027, Medical Genetics): Does DNA methylation knockdown influence phenotypic responses to pollution exposure?
 
-<b>Umama Naleef</b> (BSc 2026, Medical Genetics): Phenotypic and DNA methylation effects of PFOA in <i>Nasonia vitripennis</i>.
-
-<b>Bilal Dasoqi</b> (BSc 2026, Medical Biochemistry): Phenotypic and DNA methylation effects of Glyphosate in <i>Nasonia vitripennis</i>.
+<b>Pamela Santos</b> (MBiolSci 2027, Medical Genetics): Establishment of a novel epigenetic model towards 3Rs policy.
 
 <b>Dyuti Banerjee</b> (PhD 2026-2030, CENTA): DNA methylation as an environmentally-sensitve mutagen.
 
 <b>Cara Dixon</b> (PhD 2025-2029, MIBTP): Pollution-induced epigenetic changes in the Painted Lady butterfly.
 
-<b>Dayna Cottam</b> (PhD 2025-2029, CENTA): Multigenerational epigenetic consequences of pollution exposure in wild fish populations (Angling Trust CASE Studentship). 
+<b>Dayna Cottam</b> (PhD 2025-2029, CENTA): Epigenetic consequences of pollution exposure in wild fish populations (Angling Trust CASE Studentship). 
 
 <b>Chloe Cranfield</b> (PhD 2024-2028, CEHS): Epigenetic biomarkers for predicting transgenerational consequences of pollution exposure.
 
@@ -64,6 +61,10 @@ In addition to the core lab, we are part of an active Division/School with multi
 
 <details>
   <summary> <b><font size="+1">Undergraduate Students:</font></b> </summary>
+
+<b>Umama Naleef</b> (BSc 2026, Medical Genetics): Phenotypic and DNA methylation effects of PFOA in <i>Nasonia vitripennis</i>.
+
+<b>Bilal Dasoqi</b> (BSc 2026, Medical Biochemistry): Phenotypic and DNA methylation effects of Glyphosate in <i>Nasonia vitripennis</i>.
 
 <p><b>Nidhi Nayyar</b> (BSc 2025): Epigenetic and phenotypic consequences of Glyphosate exposure - testing a novel exposure method in <i>Nasonia vitripennis</i>.</p>
 
