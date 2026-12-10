@@ -70,3 +70,8 @@ General project management:
   <p><a href="https://www.overleaf.com/about">Overleaf</a> - this is the platform that the lab generally uses for collaborative paper writing, it involves knowing a bit of LaTeX.</p>
 
 </details>
+
+<img src="../files/Retreat_2022.png" alt="2022" style="float:left;width:250px">
+<img src="../files/Retreat_2023.png" alt="2023" style="float:left;width:250px">
+<img src="../files/Retreat_2024.png" alt="2024" style="float:left;width:250px">
+<img src="../files/Retreat_2026.png" alt="2026" style="float:left;width:250px">
